@@ -1,0 +1,20 @@
+# ビルド成果物・中間ファイル
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]ease/
+x64/
+x86/
+
+# Visual Studio 一時・ユーザー設定ファイル
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# パッケージ・テスト・ツール関連
+packages/
+[Tt]est[Rr]esult*/
+_ReSharper*/
+*.DotSettings.user
